@@ -1,0 +1,36 @@
+HTML {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+BODY {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+DIV.TabView {
+	FONT-FAMILY: Verdana, Sans-Serif; FONT-SIZE: 11px
+}
+DIV.TabView DIV.Tabs {
+	HEIGHT: 20px
+}
+DIV.TabView DIV.Tabs A {
+	TEXT-ALIGN: center; LINE-HEIGHT: 21px; WIDTH: 100px; DISPLAY: block; FLOAT: left; HEIGHT: 22px; COLOR: #004040; VERTICAL-ALIGN: middle; CURSOR: pointer; FONT-WEIGHT: 900; MARGIN-RIGHT: 1px; TEXT-DECORATION: none
+}
+DIV.TabView DIV.Tabs A:hover {
+	
+}
+DIV.TabView DIV.Tabs A.Current {
+	BORDER-LEFT: #999999 1px solid; MARGIN-TOP: 1px; BACKGROUND: #cccccc; HEIGHT: 30px; BORDER-TOP: #999999 1px solid; CURSOR: default; BORDER-RIGHT: #999999 1px solid
+}
+DIV.TabView DIV.Tabs A.Current:hover {
+	BORDER-LEFT: #999999 1px solid; MARGIN-TOP: 1px; BACKGROUND: #cccccc; HEIGHT: 30px; BORDER-TOP: #999999 1px solid; CURSOR: default; BORDER-RIGHT: #999999 1px solid
+}
+DIV.TabView DIV.Pages {
+	BORDER-BOTTOM: #999999 1px solid; BORDER-LEFT: #999999 1px solid; CLEAR: both; BORDER-TOP: #999999 1px solid; BORDER-RIGHT: #999999 1px solid
+}
+DIV.TabView DIV.Pages {
+	OVERFLOW: hidden
+}
+DIV.TabView DIV.Pages DIV.Page {
+	OVERFLOW: auto
+}
+DIV.TabView DIV.Pages DIV.Page DIV.Pad {
+	PADDING-BOTTOM: 7px; PADDING-LEFT: 7px; PADDING-RIGHT: 7px; PADDING-TOP: 7px
+}

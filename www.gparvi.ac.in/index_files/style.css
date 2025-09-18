@@ -1,0 +1,41 @@
+#site_content {
+	Z-INDEX: 10; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 400px; PADDING-RIGHT: 0px; OVERFLOW: hidden; PADDING-TOP: 0px
+}
+UL.slideshow {
+	Z-INDEX: 10; POSITION: relative; PADDING-BOTTOM: 0px; LIST-STYLE-TYPE: none; MARGIN: 0px; PADDING-LEFT: 0px; WIDTH: 400px; PADDING-RIGHT: 0px; HEIGHT: 267px; OVERFLOW: hidden; PADDING-TOP: 0px
+}
+UL.slideshow LI {
+	Z-INDEX: 10; POSITION: absolute; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; RIGHT: 0px; PADDING-TOP: 0px; LEFT: 12px
+}
+UL.slideshow LI.show {
+	Z-INDEX: 10
+}
+UL IMG {
+	BORDER-BOTTOM: medium none; BORDER-LEFT: medium none; BORDER-TOP: medium none; BORDER-RIGHT: medium none
+}
+#slideshow-caption {
+	Z-INDEX: 10;
+	POSITION: absolute;
+	WIDTH: 400px;
+	BOTTOM: 0px;
+	HEIGHT: 267px;
+	LEFT: 3px
+}
+#slideshow-caption .slideshow-caption-container {
+	Z-INDEX: 10; PADDING-BOTTOM: 0px; PADDING-LEFT: 25px; PADDING-RIGHT: 0px; PADDING-TOP: 20px
+}
+#slideshow-caption P {
+	Z-INDEX: 10; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; FONT: 130% arial, sans-serif; PADDING-TOP: 0px
+}
+nav {
+	PADDING-BOTTOM: 0px; MARGIN: 1px auto 0px; PADDING-LEFT: 0px; WIDTH: 400px; PADDING-RIGHT: 0px; FLOAT: right; PADDING-TOP: 10px
+}
+UL#nav {
+	MARGIN: 25px 10px 0px 0px; FLOAT: right
+}
+UL#nav LI A {
+	Z-INDEX: 10; POSITION: relative; TEXT-ALIGN: center; PADDING-BOTTOM: 6px; OUTLINE-STYLE: none; OUTLINE-COLOR: invert; PADDING-LEFT: 15px; OUTLINE-WIDTH: medium; PADDING-RIGHT: 10px; DISPLAY: block; FONT: 150% 'News Cycle', sans-serif; FLOAT: left; HEIGHT: 30px; OVERFLOW: hidden; TEXT-DECORATION: none; PADDING-TOP: 5px
+}
+UL#nav UL {
+	PADDING-BOTTOM: 10px; MARGIN-TOP: 20px
+}
